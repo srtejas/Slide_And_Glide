@@ -14,7 +14,7 @@ export const PartyEnquiryForm: React.FC = () => {
     dayType: 'weekday', // 'weekday' | 'weekend'
     timeSlot: 'Weekday Evening (4:00 PM – 7:00 PM)',
     packageName: 'Joyful Play Party (Up to 12 Kids)',
-    guestCount: '10–15 Kids',
+    guestCount: '15–25 Guests',
     notes: '',
   });
 
@@ -55,7 +55,7 @@ I would like to enquire about hosting a birthday party at Slide & Glide Nagarabh
 • Event Date: ${formData.eventDate || 'Flexible / To be confirmed'}
 • Day & Time Slot: ${formData.timeSlot} (${formData.dayType === 'weekday' ? 'Weekday booking' : 'Weekend booking'})
 • Selected Package: ${formData.packageName}
-• Estimated Number of Kids: ${formData.guestCount}
+• Estimated Number of Guests: ${formData.guestCount}
 
 --- SPECIAL NOTES / REQUESTS ---
 ${formData.notes || 'None'}
@@ -71,7 +71,7 @@ Phone: ${formData.phone}`;
     const mailtoUrl = `mailto:slide.glide.0926@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setMailtoGeneratedUrl(mailtoUrl);
 
-    const waText = `Hi Slide & Glide! I have submitted a birthday party enquiry for my child ${formData.childName || ''} (${formData.childAge}) on ${formData.eventDate || 'an upcoming date'} (${formData.timeSlot}). Package: ${formData.packageName}. Please share details!`;
+    const waText = `Hi Slide & Glide! I have submitted a birthday party enquiry for my child ${formData.childName || ''} (${formData.childAge}) on ${formData.eventDate || 'an upcoming date'} (${formData.timeSlot}). Guests: ${formData.guestCount}. Package: ${formData.packageName}. Please share details!`;
     const waUrl = `https://wa.me/919538678201?text=${encodeURIComponent(waText)}`;
     setWhatsappGeneratedUrl(waUrl);
 
@@ -286,10 +286,10 @@ Phone: ${formData.phone}`;
               </select>
             </div>
 
-            {/* Number of Kids */}
+            {/* Number of Guests */}
             <div>
               <label className="block text-xs font-bold text-slate-700 mb-1">
-                Estimated Number of Kids
+                Estimated Number of Guests (Up to 60+ People)
               </label>
               <select
                 name="guestCount"
@@ -297,11 +297,11 @@ Phone: ${formData.phone}`;
                 onChange={handleChange}
                 className="w-full px-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-violet-500 bg-slate-50/50"
               >
-                <option value="Up to 10 Kids">Up to 10 Kids (Small Group)</option>
-                <option value="10–15 Kids">10–15 Kids (Most Popular)</option>
-                <option value="15–25 Kids">15–25 Kids (Grand Party)</option>
-                <option value="25–40 Kids">25–40 Kids (Large Celebration)</option>
-                <option value="40+ Kids">40+ Kids (Exclusive Arena Hire)</option>
+                <option value="Up to 15 Guests">Up to 15 Guests (Intimate Gathering)</option>
+                <option value="15–25 Guests">15–25 Guests (Popular Party)</option>
+                <option value="25–40 Guests">25–40 Guests (Grand Celebration)</option>
+                <option value="40–60 Guests">40–60 Guests (Large Event)</option>
+                <option value="60+ Guests (Exclusive Arena Hire)">60+ Guests (Exclusive Arena Hire • Up to 60+ People)</option>
               </select>
             </div>
 
@@ -318,7 +318,7 @@ Phone: ${formData.phone}`;
               >
                 <option value="Joyful Play Party (Up to 12 Kids)">Joyful Play Party (Up to 12 Kids • 90m play + 30m celebration)</option>
                 <option value="Grand Adventure Party (12–25 Kids)">Grand Adventure Party (12–25 Kids • 2h play + 45m celebration)</option>
-                <option value="Exclusive Arena Hire (Private Venue)">Exclusive Arena Hire (Complete private facility)</option>
+                <option value="Exclusive Arena Hire (Up to 60+ Guests • Private Venue)">Exclusive Arena Hire (Up to 60+ Guests • Private Venue)</option>
                 <option value="Custom Party Request">Custom / Sibling Joint Party</option>
               </select>
             </div>

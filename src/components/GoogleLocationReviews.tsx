@@ -110,16 +110,28 @@ export const GoogleLocationReviews: React.FC = () => {
               </h3>
 
               <div className="space-y-1.5 text-xs text-slate-600">
-                <p className="flex items-start gap-2">
+                <a
+                  href={CONTACT_INFO.googleListingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-2 group hover:text-violet-700 transition-colors"
+                  title="Open Slide & Glide on Google Maps"
+                >
                   <MapPin className="w-4 h-4 text-rose-500 shrink-0 mt-0.5" />
-                  <span className="font-medium text-slate-800">
+                  <span className="font-medium text-slate-800 group-hover:text-violet-700 group-hover:underline">
                     {CONTACT_INFO.address}
                   </span>
-                </p>
-                <p className="flex items-center gap-2 text-violet-700 font-semibold bg-violet-50/80 px-2.5 py-1 rounded-lg border border-violet-100">
+                </a>
+                <a
+                  href={CONTACT_INFO.googleListingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-violet-700 hover:text-violet-900 font-semibold bg-violet-50/80 hover:bg-violet-100/80 px-2.5 py-1 rounded-lg border border-violet-100 transition-colors"
+                  title="Open Slide & Glide on Google Maps"
+                >
                   <span className="text-sm">📍</span>
-                  <span>{CONTACT_INFO.landmark}</span>
-                </p>
+                  <span className="hover:underline">{CONTACT_INFO.landmark}</span>
+                </a>
                 <p className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span>Plenty of free street parking &amp; easy lift/stroller accessibility for families</span>

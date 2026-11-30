@@ -5,7 +5,8 @@
 #           Annapoorneshwari Nagar, event venue with catering, kids play
 #           zone with cafe, indoor play area package rates, membership plans,
 #           roleplay games for toddlers, indoor playground Nagarabhavi 2nd stage,
-#           childrens play zone West Bangalore, slide, glide, kids play area near me
+#           childrens play zone West Bangalore, social birthday celebration,
+#           kids play area near me, birthday party area near me, slide, glide
 # ==============================================================================
 
 User-agent: *
@@ -13,6 +14,8 @@ Allow: /
 
 # Priority Crawl Paths for Kids Play Area & Birthday Venues
 Allow: /#blog
+Allow: /#blog/why-social-play-area-birthday-party-is-best-for-your-child-nagarabhavi
+Allow: /#blog/what-kids-really-gain-from-birthday-parties-in-a-play-zone-west-bangalore
 Allow: /#blog/best-birthday-party-place-why-do-birthdays-here-nagarabhavi
 Allow: /#blog/weekends-time-pass-in-nagarbhavi-bangalore-kids-play-area
 Allow: /#blog/benefits-of-indoor-playgrounds-for-child-development

@@ -88,10 +88,16 @@ export const PartiesSection: React.FC = () => {
 
               {/* Location & Café strip */}
               <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] sm:text-xs text-slate-700">
-                <span className="inline-flex items-center gap-1 font-semibold">
-                  <MapPin className="w-3.5 h-3.5 text-violet-600" />
-                  Near Annapoorneshwari Nagar &amp; Nagarabhavi 2nd Stage
-                </span>
+                <a
+                  href={CONTACT_INFO.googleListingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-semibold hover:text-violet-700 hover:underline transition-colors"
+                  title="Open Slide & Glide on Google Maps"
+                >
+                  <MapPin className="w-3.5 h-3.5 text-violet-600 shrink-0" />
+                  <span>Near Annapoorneshwari Nagar &amp; Nagarabhavi 2nd Stage</span>
+                </a>
                 <span className="inline-flex items-center gap-1 font-semibold">
                   <Coffee className="w-3.5 h-3.5 text-amber-600" />
                   Kids Play Zone with Café &amp; Parent Lounge
@@ -141,7 +147,15 @@ export const PartiesSection: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent flex items-end p-4">
                   <div className="text-white">
                     <p className="text-xs font-bold">Birthday Party Hall &amp; Cake Zone</p>
-                    <p className="text-[11px] text-white/85">Annapoorneshwari Nagar, Nagarabhavi</p>
+                    <a
+                      href={CONTACT_INFO.googleListingUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[11px] text-white/90 hover:text-amber-300 underline inline-flex items-center gap-1 transition-colors"
+                    >
+                      <MapPin className="w-3 h-3 shrink-0" />
+                      <span>Annapoorneshwari Nagar, Nagarabhavi</span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -161,7 +175,7 @@ export const PartiesSection: React.FC = () => {
                     Private &amp; Semi-Private
                   </span>
                   <p className="text-[11px] text-amber-800 mt-0.5 leading-snug">
-                    Flexible weekday &amp; weekend party slots for 10 to 40+ guests.
+                    Flexible weekday &amp; weekend party slots for up to 60+ guests.
                   </p>
                 </div>
               </div>
@@ -268,7 +282,16 @@ export const PartiesSection: React.FC = () => {
               Ready to Book Your Birthday Party Hall near Nagarbhavi?
             </h4>
             <p className="text-xs text-violet-200 mt-0.5">
-              Call our team or visit S N Arcade, Annapoorneshwari Nagar (open daily 11:00 AM – 9:00 PM) to tour the party space.
+              Call our team or visit{' '}
+              <a
+                href={CONTACT_INFO.googleListingUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-violet-300 hover:text-amber-300 font-semibold transition-colors"
+              >
+                S N Arcade, Annapoorneshwari Nagar
+              </a>{' '}
+              (open daily 11:00 AM – 9:00 PM) to tour the party space.
             </p>
           </div>
 

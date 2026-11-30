@@ -116,6 +116,14 @@ export const Footer: React.FC = () => {
         {/* Blog Post Quick Navigation */}
         <div className="py-4 border-b border-slate-800 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] text-slate-400">
           <span className="font-bold text-slate-300">Featured Parent Guides:</span>
+          <a href="#blog/why-social-play-area-birthday-party-is-best-for-your-child-nagarabhavi" className="text-pink-300 hover:text-pink-200 font-bold transition-colors">
+            💝 Why Celebrate Birthdays in a Social Play Area
+          </a>
+          <span>•</span>
+          <a href="#blog/what-kids-really-gain-from-birthday-parties-in-a-play-zone-west-bangalore" className="text-emerald-300 hover:text-emerald-200 font-bold transition-colors">
+            🌟 What Kids Gain From Play Area Birthdays
+          </a>
+          <span>•</span>
           <a href="#blog/best-birthday-party-place-why-do-birthdays-here-nagarabhavi" className="text-amber-300 hover:text-amber-200 font-bold transition-colors">
             🎂 Best Birthday Party Place &amp; Why Celebrate Here
           </a>

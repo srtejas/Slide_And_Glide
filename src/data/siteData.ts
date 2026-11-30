@@ -382,17 +382,17 @@ export const BIRTHDAY_PACKAGES = [
   {
     id: 'exclusive-party',
     name: 'Exclusive Arena Hire',
-    tag: 'Private Venue Hire',
+    tag: 'Up to 60+ Guests • Private Venue Hire',
     duration: 'Custom Duration • Complete Privacy',
     price: 'Custom Enquiries',
     features: [
-      '100% private, exclusive access to the complete indoor arena',
+      '100% private, exclusive access to the complete indoor arena for up to 60+ guests (kids & adults)',
       'Entire childrens play zone reserved only for your invited guests',
       'Full event venue with catering setup, dining area & café counter',
       'Customized music playlist & personalized celebration timeline',
       'Attentive play staff & dedicated hospitality team',
     ],
-    highlight: 'VIP private birthday party venue in Nagarabhavi with complete freedom',
+    highlight: 'VIP private birthday party venue in Nagarabhavi hosting up to 60+ guests with complete freedom',
     badge: 'VIP Exclusive',
   },
 ];
@@ -420,7 +420,7 @@ export const SEO_FAQ_ITEMS = [
   },
   {
     question: 'Do you offer birthday party halls near Annapoorneshwari Nagar with catering options?',
-    answer: 'Yes! Looking for a premium birthday party hall near Nagarbhavi or birthday party halls near Annapoorneshwari Nagar? Slide & Glide offers customizable, hassle-free birthday party packages for kids up to 10 years old, and works as an event venue with catering and refreshment serving support. Call +91 97397 80837 or message us on WhatsApp to plan your event.',
+    answer: 'Yes! Looking for a premium birthday party hall near Nagarbhavi or birthday party halls near Annapoorneshwari Nagar? Slide & Glide comfortably hosts up to 60+ guests with customizable, hassle-free birthday party packages for kids up to 10 years old, and works as an event venue with catering and refreshment serving support. Call +91 97397 80837 or message us on WhatsApp to plan your event.',
   },
   {
     question: 'Is Slide & Glide a kids play zone with café and parent seating?',

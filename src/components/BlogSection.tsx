@@ -263,7 +263,16 @@ export const BlogSection: React.FC<BlogProps> = ({
                 {activePost.ctaText || 'Experience Clean, Safe & Joyful Play at Slide & Glide!'}
               </h3>
               <p className="text-xs sm:text-sm text-violet-100 leading-relaxed max-w-2xl mb-6">
-                Located at S N Arcade, 3rd Floor, above Bakasura Bandi in Annapoorneshwari Nagar, Nagarabhavi. Open daily from 11:00 AM to 9:00 PM with play sessions starting from 249 onwards for walk-ins and tailored birthday party packages.
+                Located at{' '}
+                <a
+                  href={CONTACT_INFO.googleListingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-violet-300 hover:text-amber-300 font-semibold"
+                >
+                  S N Arcade, 3rd Floor, above Bakasura Bandi in Annapoorneshwari Nagar, Nagarabhavi
+                </a>
+                . Open daily from 11:00 AM to 9:00 PM with play sessions starting from 249 onwards for walk-ins and tailored birthday party packages.
               </p>
               <div className="flex flex-wrap gap-3">
                 <button
@@ -556,7 +565,16 @@ export const BlogSection: React.FC<BlogProps> = ({
                 Looking for the Best Indoor Kids Play Area in Nagarabhavi?
               </h4>
               <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-xl">
-                Slide &amp; Glide is open daily 11:00 AM – 9:00 PM at S N Arcade, 3rd Floor, Annapoorneshwari Nagar. Walk-ins welcomed anytime with free street parking and parent lounges!
+                Slide &amp; Glide is open daily 11:00 AM – 9:00 PM at{' '}
+                <a
+                  href={CONTACT_INFO.googleListingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-violet-700 hover:text-violet-900 underline font-semibold"
+                >
+                  S N Arcade, 3rd Floor, Annapoorneshwari Nagar
+                </a>
+                . Walk-ins welcomed anytime with free street parking and parent lounges!
               </p>
             </div>
           </div>

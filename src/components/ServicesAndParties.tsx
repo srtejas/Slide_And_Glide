@@ -393,7 +393,16 @@ export const ServicesAndParties: React.FC = () => {
                 <div>
                   <h5 className="text-xs font-bold text-slate-900">Free Street Parking</h5>
                   <p className="text-[11px] text-slate-600 mt-0.5">
-                    Plenty of free street parking around S N Arcade near Nagarabhavi 2nd Stage.
+                    Plenty of free street parking around{' '}
+                    <a
+                      href={CONTACT_INFO.googleListingUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-violet-700 hover:text-violet-900 underline font-semibold"
+                    >
+                      S N Arcade near Nagarabhavi 2nd Stage
+                    </a>
+                    .
                   </p>
                 </div>
               </div>

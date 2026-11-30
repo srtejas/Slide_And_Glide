@@ -180,10 +180,16 @@ export const HeroAbout: React.FC = () => {
 
           {/* Quick Location & Timings Badge */}
           <div className="mt-3 inline-flex flex-wrap items-center justify-center gap-2 text-xs font-semibold text-slate-700 bg-slate-100/80 border border-slate-200/80 px-3.5 py-1.5 rounded-full">
-            <span className="flex items-center gap-1 text-violet-700">
-              <MapPin className="w-3.5 h-3.5" />
+            <a
+              href={CONTACT_INFO.googleListingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1 text-violet-700 hover:text-violet-900 hover:underline transition-colors"
+              title="Open Slide & Glide on Google Maps"
+            >
+              <MapPin className="w-3.5 h-3.5 shrink-0" />
               <span>{CONTACT_INFO.shortAddress}</span>
-            </span>
+            </a>
             <span className="text-slate-400 hidden sm:inline">•</span>
             <span className="text-emerald-700 font-bold">Open Daily 11:00 AM – 9:00 PM</span>
           </div>
