@@ -166,6 +166,10 @@ export const Footer: React.FC = () => {
           <span className="flex items-center gap-1.5 text-amber-400">
             <span>🧦</span> Socks Mandatory
           </span>
+          <span className="text-slate-600 hidden sm:inline">•</span>
+          <span className="flex items-center gap-1.5 text-sky-400">
+            <span>🛗</span> Easy Lift Access (3rd Floor)
+          </span>
         </div>
 
         {/* SEO Tagline / Keyword summary */}

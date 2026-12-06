@@ -401,14 +401,14 @@ export const BIRTHDAY_PERKS = [
   { title: '100% Screen-Free Fun', desc: 'Active physical play on safe slides, trampolines & ball pits' },
   { title: 'Catering & Café Zone', desc: 'Flexible event venue with catering & snack serving space' },
   { title: 'Zero Stress for Parents', desc: 'Our team assists with setup and coordination so you relax' },
-  { title: 'Prime Nagarabhavi Spot', desc: 'Near Annapoorneshwari Nagar & Nagarabhavi 2nd Stage with parking' },
+  { title: 'Prime Nagarabhavi Spot', desc: 'Near Annapoorneshwari Nagar & Nagarabhavi 2nd Stage with parking & lift access' },
 ];
 
 // Frequently Asked Questions including user specific inquiries & high-intent SEO queries
 export const SEO_FAQ_ITEMS = [
   {
     question: 'Where is Slide & Glide located in Nagarabhavi & West Bangalore?',
-    answer: 'Slide & Glide is a premier childrens play zone in West Bangalore located near Nagarabhavi 2nd Stage and Annapoorneshwari Nagar, Bengaluru 560091. Our exact address is 3rd floor, No 125, S N Arcade, above Bakasura Bandi, Annapoorneshwari Nagar, Nagarabhavi, Bangalore, Karnataka 560091.',
+    answer: 'Slide & Glide is a premier childrens play zone in West Bangalore located near Nagarabhavi 2nd Stage and Annapoorneshwari Nagar, Bengaluru 560091. Our exact address is 3rd floor, No 125, S N Arcade, above Bakasura Bandi, Annapoorneshwari Nagar, Nagarabhavi, Bangalore, Karnataka 560091—with easy lift access directly to the 3rd floor play area.',
   },
   {
     question: 'What ages is the play area suitable for? Do you have roleplay games for toddlers?',
@@ -432,7 +432,11 @@ export const SEO_FAQ_ITEMS = [
   },
   {
     question: 'Is there parking?',
-    answer: 'Yes, there is ample free street parking in the quiet avenues around S N Arcade, along with easy lift and stroller access.',
+    answer: 'Yes, there is ample free street parking in the quiet avenues around S N Arcade, along with easy lift and stroller access directly to our 3rd floor play area.',
+  },
+  {
+    question: 'Is there lift access to the play area for strollers, toddlers, and grandparents?',
+    answer: 'Yes! Although Slide & Glide is located on the 3rd floor of S N Arcade, the building features convenient lift (elevator) access straight from the ground floor—making it effortless for parents with baby strollers, toddlers, and elderly grandparents visiting for playtime or birthday parties.',
   },
   {
     question: 'How do I get directions or make a booking?',

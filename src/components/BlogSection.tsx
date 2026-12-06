@@ -574,7 +574,7 @@ export const BlogSection: React.FC<BlogProps> = ({
                 >
                   S N Arcade, 3rd Floor, Annapoorneshwari Nagar
                 </a>
-                . Walk-ins welcomed anytime with free street parking and parent lounges!
+                . Walk-ins welcomed anytime with free street parking, easy lift access to the 3rd floor, and parent lounges!
               </p>
             </div>
           </div>

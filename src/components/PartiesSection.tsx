@@ -102,6 +102,10 @@ export const PartiesSection: React.FC = () => {
                   <Coffee className="w-3.5 h-3.5 text-amber-600" />
                   Kids Play Zone with Café &amp; Parent Lounge
                 </span>
+                <span className="inline-flex items-center gap-1 font-semibold text-emerald-700">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                  Easy Lift Access (3rd Floor) &amp; Street Parking
+                </span>
               </div>
 
               {/* Quick CTAs */}
@@ -289,9 +293,9 @@ export const PartiesSection: React.FC = () => {
                 rel="noopener noreferrer"
                 className="underline decoration-violet-300 hover:text-amber-300 font-semibold transition-colors"
               >
-                S N Arcade, Annapoorneshwari Nagar
+                S N Arcade, 3rd Floor, Annapoorneshwari Nagar
               </a>{' '}
-              (open daily 11:00 AM – 9:00 PM) to tour the party space.
+              (with convenient lift access, open daily 11:00 AM – 9:00 PM) to tour the party space.
             </p>
           </div>
 

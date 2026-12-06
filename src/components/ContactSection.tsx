@@ -303,6 +303,8 @@ ${contactForm.name}`;
                 <span>•</span>
                 <span className="text-violet-700 font-bold">✓ 24/7 CCTV</span>
                 <span>•</span>
+                <span>Easy lift access (3rd floor)</span>
+                <span>•</span>
                 <span>Free street parking</span>
               </div>
             </div>

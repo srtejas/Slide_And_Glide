@@ -391,9 +391,9 @@ export const ServicesAndParties: React.FC = () => {
               <div className="p-3.5 rounded-xl bg-white border border-slate-200 flex items-start gap-3">
                 <span className="text-xl">🚗</span>
                 <div>
-                  <h5 className="text-xs font-bold text-slate-900">Free Street Parking</h5>
+                  <h5 className="text-xs font-bold text-slate-900">Free Parking &amp; Lift Access</h5>
                   <p className="text-[11px] text-slate-600 mt-0.5">
-                    Plenty of free street parking around{' '}
+                    Plenty of free street parking and easy lift access to the 3rd floor at{' '}
                     <a
                       href={CONTACT_INFO.googleListingUrl}
                       target="_blank"
