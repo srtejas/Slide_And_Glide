@@ -116,6 +116,10 @@ export const Footer: React.FC = () => {
         {/* Blog Post Quick Navigation */}
         <div className="py-4 border-b border-slate-800 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] text-slate-400">
           <span className="font-bold text-slate-300">Featured Parent Guides:</span>
+          <a href="#blog/school-field-trips-kids-play-area-nagarabhavi-west-bangalore" className="text-sky-300 hover:text-sky-200 font-bold transition-colors">
+            🎒 School Field Trips (Trusted by 5 Schools)
+          </a>
+          <span>•</span>
           <a href="#blog/why-social-play-area-birthday-party-is-best-for-your-child-nagarabhavi" className="text-pink-300 hover:text-pink-200 font-bold transition-colors">
             💝 Why Celebrate Birthdays in a Social Play Area
           </a>
@@ -187,6 +191,8 @@ export const Footer: React.FC = () => {
           <span>Roleplay Games for Toddlers</span>
           <span>•</span>
           <span>Indoor Playground Nagarabhavi 2nd Stage</span>
+          <span>•</span>
+          <span>School Field Trips Nagarabhavi (Trusted by 5 Schools)</span>
           <span>•</span>
           <span>Childrens Play Zone West Bangalore</span>
         </div>

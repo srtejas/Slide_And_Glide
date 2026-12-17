@@ -35,6 +35,7 @@ export const CONTACT_INFO = {
   pinCode: '560091',
   whatsappUrl: 'https://wa.me/919538678201?text=Hi%20Slide%20%26%20Glide!%20I%20would%20like%20to%20inquire%20about%20entry%20and%20visiting%20timings.',
   whatsappBirthdayUrl: 'https://wa.me/919538678201?text=Hi%20Slide%20%26%20Glide!%20I%20would%20like%20to%20inquire%20about%20booking%20a%20kids%20birthday%20party%20at%20your%20Nagarabhavi%20arena.',
+  whatsappSchoolTripUrl: 'https://wa.me/919538678201?text=Hi%20Slide%20%26%20Glide!%20We%20would%20like%20to%20enquire%20about%20School%20Field%20Trip%20group%20bookings%20and%20your%20best%20school%20prices%20at%20Nagarabhavi.',
   instagramUrl: 'https://www.instagram.com/slideandglideplayzone/',
   instagramHandle: '@slideandglideplayzone',
   youtubeUrl: 'https://youtube.com/@slide_glide_play_party_area?si=_kCAlSf6KQu-eDUN',
@@ -59,6 +60,7 @@ export const IMAGES = {
   boardSticker: boardStickerImg,
   wallClimbing: wallClimbingImg,
   birthday: birthdayImg,
+  schoolTrip: '/assets/aistudio/IMG-20261117-WA0015_c7df845b.jpg',
 };
 
 // Real play arena photos for the carousel (no animated slides)
@@ -132,6 +134,13 @@ export const PHOTOS = [
     category: 'Celebrations',
     src: birthdayImg,
     description: 'Joyful birthday celebrations with cake cutting, music, active play, and stress-free hosting.',
+  },
+  {
+    id: 'school-field-trips',
+    title: 'School Field Trips • Trusted by 5 Schools',
+    category: 'School Field Trips',
+    src: '/assets/aistudio/IMG-20261117-WA0015_c7df845b.jpg',
+    description: '5 schools across West Bangalore have trusted Slide & Glide for safe, structured student field trips with special group rates.',
   },
 ];
 
@@ -449,6 +458,10 @@ export const SEO_FAQ_ITEMS = [
   {
     question: 'What are your operating hours and timings in Nagarabhavi?',
     answer: 'Slide & Glide is open 7 days a week (Monday through Sunday) from 11:00 AM to 9:00 PM. Walk-ins are always welcome!',
+  },
+  {
+    question: 'Do you host school field trips and preschool outings? What are the group rates?',
+    answer: 'Yes! 5 schools across West Bangalore have already trusted Slide & Glide for safe, joyful school field trips for preschool and primary students (ages 1–10). We offer dedicated weekday slots, complimentary teacher entry, 24/7 CCTV safety, lift access, and special discounted student group pricing—reach out on WhatsApp or call +91 97397 80837 for our best school trip prices.',
   },
   {
     question: 'What makes Slide & Glide great for weekend activities for kids in West Bangalore?',

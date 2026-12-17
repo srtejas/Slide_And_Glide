@@ -5,8 +5,11 @@
 #           Annapoorneshwari Nagar, event venue with catering, kids play
 #           zone with cafe, indoor play area package rates, membership plans,
 #           roleplay games for toddlers, indoor playground Nagarabhavi 2nd stage,
-#           childrens play zone West Bangalore, social birthday celebration,
-#           kids play area near me, birthday party area near me, slide, glide
+#           childrens play zone West Bangalore, school field trips Nagarabhavi,
+#           benefits of slides and swings, trampoline and lego play development,
+#           affordable kids birthday party hall, social bonding indoor play,
+#           social birthday celebration, kids play area near me, birthday party
+#           area near me, slide, glide
 # ==============================================================================
 
 User-agent: *
@@ -14,6 +17,15 @@ Allow: /
 
 # Priority Crawl Paths for Kids Play Area & Birthday Venues
 Allow: /#blog
+Allow: /#blog/why-playing-on-slides-is-beneficial-for-kids-nagarabhavi
+Allow: /#blog/why-playing-on-swings-is-beneficial-for-child-development
+Allow: /#blog/why-indoor-play-area-promotes-social-bonding-for-kids
+Allow: /#blog/what-a-lego-board-does-to-kids-development-nagarabhavi
+Allow: /#blog/why-trampolines-are-good-for-kids-development-bangalore
+Allow: /#blog/how-building-lego-blocks-develops-a-child-creativity-and-focus
+Allow: /#blog/cost-effective-way-to-host-kids-birthday-party-nagarabhavi
+Allow: /#blog/taking-school-to-indoor-play-areas-bonding-and-trust
+Allow: /#blog/school-field-trips-kids-play-area-nagarabhavi-west-bangalore
 Allow: /#blog/why-social-play-area-birthday-party-is-best-for-your-child-nagarabhavi
 Allow: /#blog/what-kids-really-gain-from-birthday-parties-in-a-play-zone-west-bangalore
 Allow: /#blog/best-birthday-party-place-why-do-birthdays-here-nagarabhavi

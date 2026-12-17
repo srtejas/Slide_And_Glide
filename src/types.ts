@@ -92,6 +92,7 @@ export interface BlogPost {
   relatedKeywords: string[];
   readingTime: string;
   publishedDate: string;
+  publishAt?: string;
   category: string;
   coverImage: string;
   excerpt: string;

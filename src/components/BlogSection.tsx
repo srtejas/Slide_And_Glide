@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { BlogPost } from '../types';
-import { BLOG_POSTS } from '../data/blogData';
+import { getPublishedBlogPosts, getUpcomingScheduledPosts } from '../data/blogData';
 import { CONTACT_INFO, IMAGES } from '../data/siteData';
 import {
   Calendar,
@@ -38,14 +38,23 @@ export const BlogSection: React.FC<BlogProps> = ({
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [copiedLink, setCopiedLink] = useState(false);
+  const [now, setNow] = useState<Date>(() => new Date());
+
+  useEffect(() => {
+    const timer = setInterval(() => setNow(new Date()), 30000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const publishedPosts = getPublishedBlogPosts(now);
+  const upcomingPosts = getUpcomingScheduledPosts(now);
 
   const activePost = currentSlug
-    ? BLOG_POSTS.find((p) => p.slug === currentSlug) || null
+    ? publishedPosts.find((p) => p.slug === currentSlug) || null
     : null;
 
-  const categories = ['All', ...Array.from(new Set(BLOG_POSTS.map((p) => p.category)))];
+  const categories = ['All', ...Array.from(new Set(publishedPosts.map((p) => p.category)))];
 
-  const filteredPosts = BLOG_POSTS.filter((post) => {
+  const filteredPosts = publishedPosts.filter((post) => {
     const matchesCategory =
       selectedCategory === 'All' || post.category === selectedCategory;
     const matchesSearch =
@@ -275,6 +284,21 @@ export const BlogSection: React.FC<BlogProps> = ({
                 . Open daily from 11:00 AM to 9:00 PM with play sessions starting from 249 onwards for walk-ins and tailored birthday party packages.
               </p>
               <div className="flex flex-wrap gap-3">
+                <a
+                  href={
+                    activePost.slug === 'school-field-trips-kids-play-area-nagarabhavi-west-bangalore'
+                      ? CONTACT_INFO.whatsappSchoolTripUrl
+                      : CONTACT_INFO.whatsappUrl
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-600 text-white text-xs sm:text-sm font-extrabold px-5 py-2.5 rounded-xl shadow-xs transition-colors"
+                >
+                  <WhatsAppIcon className="w-4 h-4" />
+                  {activePost.slug === 'school-field-trips-kids-play-area-nagarabhavi-west-bangalore'
+                    ? 'WhatsApp for Best School Prices'
+                    : 'WhatsApp for Best Prices'}
+                </a>
                 <button
                   onClick={() => {
                     onNavigateHome();
@@ -310,7 +334,7 @@ export const BlogSection: React.FC<BlogProps> = ({
               More Articles from Our Parenting &amp; Play Guide
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {BLOG_POSTS.filter((p) => p.slug !== activePost.slug)
+              {publishedPosts.filter((p) => p.slug !== activePost.slug)
                 .slice(0, 2)
                 .map((related) => (
                   <div
@@ -551,6 +575,50 @@ export const BlogSection: React.FC<BlogProps> = ({
             >
               Reset Filters
             </button>
+          </div>
+        )}
+
+        {/* Scheduled Weekly Friday 5 PM IST Topics Calendar */}
+        {upcomingPosts.length > 0 && (
+          <div className="bg-white border border-amber-200/90 rounded-3xl p-6 sm:p-8 mt-12 shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+              <div>
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-900 bg-amber-100 border border-amber-200 px-3 py-1 rounded-full mb-2">
+                  <Calendar className="w-3.5 h-3.5 text-amber-700" />
+                  <span>Weekly Friday Releases • 5:00 PM IST</span>
+                </span>
+                <h3 className="text-lg sm:text-xl font-black text-slate-900 font-['Fredoka',sans-serif]">
+                  Upcoming Scheduled Guides (Every Friday at 5:00 PM IST)
+                </h3>
+              </div>
+              <p className="text-xs text-slate-500 font-medium">
+                {upcomingPosts.length} upcoming weekly articles queued
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              {upcomingPosts.map((post) => (
+                <div
+                  key={post.slug}
+                  className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between gap-2"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2 mb-1.5">
+                      <span className="text-[10px] font-extrabold text-violet-700 bg-violet-100/80 px-2 py-0.5 rounded-full">
+                        {post.category}
+                      </span>
+                    </div>
+                    <h4 className="text-xs font-bold text-slate-900 leading-snug line-clamp-2">
+                      {post.title}
+                    </h4>
+                  </div>
+                  <div className="pt-2 border-t border-slate-200/70 flex items-center gap-1.5 text-[11px] font-semibold text-amber-800">
+                    <Clock className="w-3 h-3 text-amber-600 shrink-0" />
+                    <span>Fri, {post.publishedDate} • 5:00 PM IST</span>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         )}
 

@@ -12,7 +12,7 @@ import { Footer } from './components/Footer';
 import { StickyQuickBar } from './components/StickyQuickBar';
 import { ScrollToTopButton } from './components/ScrollToTopButton';
 import { BlogSection } from './components/BlogSection';
-import { BLOG_POSTS } from './data/blogData';
+import { getPublishedBlogPosts } from './data/blogData';
 
 export default function App() {
   const [currentRoute, setCurrentRoute] = useState<{
@@ -22,6 +22,14 @@ export default function App() {
     page: 'home',
     slug: null,
   });
+  const [now, setNow] = useState<Date>(() => new Date());
+
+  useEffect(() => {
+    const timer = setInterval(() => setNow(new Date()), 30000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const publishedBlogPosts = getPublishedBlogPosts(now);
 
   // Listen to hash changes for robust client-side routing & deep linking
   useEffect(() => {
@@ -48,7 +56,7 @@ export default function App() {
   useEffect(() => {
     if (currentRoute.page === 'blog') {
       if (currentRoute.slug) {
-        const post = BLOG_POSTS.find((p) => p.slug === currentRoute.slug);
+        const post = publishedBlogPosts.find((p) => p.slug === currentRoute.slug);
         if (post) {
           document.title = `${post.metaTitle} | Slide & Glide`;
           const metaDesc = document.querySelector('meta[name="description"]');
@@ -164,7 +172,7 @@ export default function App() {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {BLOG_POSTS.slice(0, 3).map((post) => (
+                {publishedBlogPosts.slice(0, 3).map((post) => (
                   <div
                     key={post.slug}
                     onClick={() => navigateToBlog(post.slug)}
