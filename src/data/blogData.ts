@@ -433,14 +433,18 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Why Playing on Slides Is So Beneficial for Your Child’s Physical & Emotional Growth',
     metaTitle: 'Why Playing on Slides Is Beneficial for Kids | Slide & Glide Nagarabhavi',
     metaDescription: 'Climbing up and sliding down builds courage, core balance, spatial judgment, and turn-taking. Discover why padded slides are essential for child development at Slide & Glide.',
-    targetKeyword: 'kids slides indoor playground Nagarabhavi',
+    targetKeyword: 'slide for kids indoor',
     relatedKeywords: [
-      'why playing on slides is good for kids',
+      'kids slide',
+      'slides for kids',
+      'kids slide indoor',
+      'slide for kids',
+      'sliding for kids',
+      'kids play area near me',
+      'play area near me',
       'indoor playground Nagarabhavi 2nd stage',
       'childrens play zone West Bangalore',
       'gross motor skills climbing and sliding',
-      'vestibular balance toddlers',
-      'soft play slides Bangalore',
       'slide',
       'glide'
     ],
@@ -449,8 +453,8 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: '2026-12-18T17:00:00+05:30',
     category: 'Child Development',
     coverImage: slidesImg,
-    excerpt: 'From climbing the steps to that fearless glide down into the ball pit, slides pack huge developmental magic into every joyful second. Here is what your child learns on every ride.',
-    intro: 'Watch any child walk into Slide & Glide, and their eyes light up toward the colorful slides first. Climbing up the padded steps, pausing for a heartbeat at the top, and gliding smoothly down into the cushioned landing isn’t just thrilling—it’s a complete mini-workout in courage, coordination, and body awareness.',
+    excerpt: 'From climbing the steps to that fearless glide down into the ball pit, slides for kids pack huge developmental magic into every joyful second. Discover why kids slide indoor play matters.',
+    intro: 'Watch any child walk into Slide & Glide—the favorite kids play area near me in Nagarabhavi—and their eyes light up toward our colorful indoor slides for kids first. Climbing up the padded steps of a slide for kids indoor structure, pausing for a heartbeat at the top, and enjoying safe sliding for kids down into the cushioned ball pit isn’t just thrilling—it’s a complete mini-workout in courage, coordination, and body awareness.',
     sections: [
       {
         heading: '1. Climbing Strength, Core Stability & Coordination',

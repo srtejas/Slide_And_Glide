@@ -80,7 +80,7 @@ export default function App() {
       if (metaDesc) {
         metaDesc.setAttribute(
           'content',
-          'Looking for a premium birthday party hall near Nagarbhavi or childrens play zone in West Bangalore? Slide & Glide offers indoor playground Nagarabhavi 2nd stage sessions from ₹249, discounted membership plans, roleplay games for toddlers, kids play zone with café, and customizable event venue with catering packages.'
+          'Looking for the best kids play area near me or play area near me in West Bangalore? Slide & Glide offers a safe kids slide indoor arena, slides for kids, roleplay games for toddlers, café lounge, sessions from ₹249, and customizable birthday party halls near Annapoorneshwari Nagar.'
         );
       }
     }

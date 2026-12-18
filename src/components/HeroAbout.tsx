@@ -41,7 +41,7 @@ export const HeroAbout: React.FC = () => {
           </p>
 
           <p className="mt-1 text-xs sm:text-sm font-bold text-slate-700">
-            Childrens Play Zone West Bangalore • Kids Play Zone with Café • Roleplay Games for Toddlers
+            Kids Play Area Near Me • Childrens Play Zone West Bangalore • Kids Slide Indoor &amp; Café Lounge
           </p>
 
           {/* Age Demarcation & Pricing Callout */}
@@ -57,10 +57,10 @@ export const HeroAbout: React.FC = () => {
           {/* About Context - Parent-first, authentic & transparent copy */}
           <div className="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto space-y-2">
             <p>
-              Welcome to <strong>Slide &amp; Glide</strong> — the trusted <strong>indoor playground Nagarabhavi 2nd stage</strong> and <strong>childrens play zone West Bangalore</strong> families love, built for children to jump, explore, and celebrate in a safe, <strong>24/7 CCTV monitored</strong>, and <strong>cleaned every day</strong> arena.
+              Welcome to <strong>Slide &amp; Glide</strong> — the #1 <strong>play area near me</strong>, <strong>indoor playground Nagarabhavi 2nd stage</strong>, and <strong>childrens play zone West Bangalore</strong> families love, built for children to jump, slide, glide, and celebrate in a safe, <strong>24/7 CCTV monitored</strong>, and <strong>cleaned every day</strong> arena.
             </p>
             <p className="text-xs sm:text-sm text-slate-500">
-              Designed for kids aged <strong>1–10 years</strong>, our <strong>kids play zone with café</strong> &amp; parent lounge features creative <strong>roleplay games for toddlers</strong> (ages 1–3), colorful <strong>slides and swings along with a multi-level obstacle area</strong>, trampolines, and customizable <strong>birthday party halls near Annapoorneshwari Nagar</strong>!
+              Designed for kids aged <strong>1–10 years</strong>, our <strong>kids play zone with café</strong> &amp; parent lounge features a vibrant <strong>kids slide indoor</strong> zone with padded <strong>slides for kids</strong> for safe <strong>sliding for kids</strong>, creative <strong>roleplay games for toddlers</strong> (ages 1–3), swings, a multi-level obstacle area, trampolines, and customizable <strong>birthday party halls near Annapoorneshwari Nagar</strong>!
             </p>
           </div>
 

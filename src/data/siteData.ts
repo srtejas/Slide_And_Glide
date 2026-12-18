@@ -67,10 +67,10 @@ export const IMAGES = {
 export const PHOTOS = [
   {
     id: 'slides',
-    title: 'Multi-Level Slides & Soft Play',
-    category: 'Slides & Climbers',
+    title: 'Indoor Kids Slide & Multi-Level Soft Play',
+    category: 'Slides for Kids',
     src: slideImg,
-    description: 'Safe, padded slides and crawl tunnels engineered for dynamic motor coordination.',
+    description: 'Safe, padded kids slide indoor chutes, slide for kids indoor zones, and crawl tunnels engineered for joyful sliding for kids and motor coordination.',
   },
   {
     id: 'trampoline',
@@ -262,9 +262,9 @@ export const HYGIENE_STANDARDS = [
 export const SERVICES_LIST = [
   {
     id: 'soft-play',
-    title: 'Soft Play Area & Adventure Zone',
-    tag: 'Ages 1–10 Years • West Bangalore',
-    desc: 'Our expansive childrens play zone West Bangalore families trust is built for kids aged 1–10 years. Enjoy joyful slides and swings along with a padded obstacle area, climbing bridges, and sensory crawl tunnels at our indoor playground Nagarabhavi 2nd stage.',
+    title: 'Kids Slide Indoor & Soft Play Adventure Zone',
+    tag: 'Play Area Near Me • Ages 1–10 Yrs',
+    desc: 'Our expansive kids play area near me and childrens play zone West Bangalore families trust is built for kids aged 1–10 years. Enjoy a thrilling slide for kids indoor arena with padded slides for kids, safe sliding for kids, swings, a multi-level obstacle area, climbing bridges, and sensory crawl tunnels at our indoor playground Nagarabhavi 2nd stage.',
     icon: 'Castle',
     badge: 'Popular',
   },
@@ -417,7 +417,11 @@ export const BIRTHDAY_PERKS = [
 export const SEO_FAQ_ITEMS = [
   {
     question: 'Where is Slide & Glide located in Nagarabhavi & West Bangalore?',
-    answer: 'Slide & Glide is a premier childrens play zone in West Bangalore located near Nagarabhavi 2nd Stage and Annapoorneshwari Nagar, Bengaluru 560091. Our exact address is 3rd floor, No 125, S N Arcade, above Bakasura Bandi, Annapoorneshwari Nagar, Nagarabhavi, Bangalore, Karnataka 560091—with easy lift access directly to the 3rd floor play area.',
+    answer: 'Slide & Glide is a premier kids play area near me and childrens play zone in West Bangalore located near Nagarabhavi 2nd Stage and Annapoorneshwari Nagar, Bengaluru 560091. Our exact address is 3rd floor, No 125, S N Arcade, above Bakasura Bandi, Annapoorneshwari Nagar, Nagarabhavi, Bangalore, Karnataka 560091—with easy lift access directly to the 3rd floor play area.',
+  },
+  {
+    question: 'Does Slide & Glide have a safe indoor kids slide and slide for kids indoor zone?',
+    answer: 'Yes! As a top-rated play area near me in Nagarabhavi, Slide & Glide features padded slides for kids of all ages—including multi-level kids slide indoor adventure chutes, gentle toddler mini slides (ages 1–3), and smooth sliding for kids into our sanitized sensory ball pit.',
   },
   {
     question: 'What ages is the play area suitable for? Do you have roleplay games for toddlers?',

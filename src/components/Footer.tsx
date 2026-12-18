@@ -178,6 +178,14 @@ export const Footer: React.FC = () => {
 
         {/* SEO Tagline / Keyword summary */}
         <div className="py-4 border-b border-slate-800 text-[11px] text-slate-400 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center">
+          <span>Kids Play Area Near Me</span>
+          <span>•</span>
+          <span>Play Area Near Me</span>
+          <span>•</span>
+          <span>Kids Slide Indoor &amp; Slides for Kids</span>
+          <span>•</span>
+          <span>Slide for Kids Indoor &amp; Sliding for Kids</span>
+          <span>•</span>
           <span>Kids Birthday Party Venue Nagarbhavi</span>
           <span>•</span>
           <span>Birthday Party Halls Near Annapoorneshwari Nagar</span>

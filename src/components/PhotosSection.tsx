@@ -79,7 +79,7 @@ export const PhotosSection: React.FC = () => {
             Explore Slide &amp; Glide Play Zones
           </h2>
           <p className="mt-1 text-xs sm:text-sm text-slate-600">
-            Swipe or use controls to tour our soft-play slides, trampoline beds, sensory ball pits, and creative pretend play towns.
+            Swipe to tour our kids play area near me—featuring padded slides for kids, kids slide indoor chutes, safe sliding for kids, trampoline beds, sensory ball pits, and creative pretend play towns.
           </p>
         </div>
 
@@ -118,7 +118,7 @@ export const PhotosSection: React.FC = () => {
               >
                 <img
                   src={photo.src}
-                  alt={photo.title}
+                  alt={`${photo.title} - Slide & Glide Kids Play Area Near Me Nagarabhavi`}
                   loading={idx === 0 ? "eager" : "lazy"}
                   decoding="async"
                   width="1200"
