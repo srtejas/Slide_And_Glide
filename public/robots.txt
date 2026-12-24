@@ -46,13 +46,42 @@ Allow: /#reviews
 Allow: /#faq
 Allow: /#contact
 
-# Direct access to all verification, assets and sitemaps
+# Direct access to all verification, assets, llms.txt and sitemaps
+Allow: /llms.txt
 Allow: /googled8ac7ee292cb8a58.html
 Allow: /sitemap.xml
 Allow: /favicon.ico
 Allow: /favicon.png
 Allow: /favicon.svg
 Allow: /logo.png
+
+# Explicitly allow Google, Bing & AI Search crawlers (ChatGPT Search, AI Overviews, Perplexity, Claude)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 # Sitemaps
 Sitemap: https://slide-and-glide.vercel.app/sitemap.xml

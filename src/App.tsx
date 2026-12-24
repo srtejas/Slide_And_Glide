@@ -80,7 +80,7 @@ export default function App() {
       if (metaDesc) {
         metaDesc.setAttribute(
           'content',
-          'Looking for the best kids play area near me or play area near me in West Bangalore? Slide & Glide offers a safe kids slide indoor arena, slides for kids, roleplay games for toddlers, café lounge, sessions from ₹249, and customizable birthday party halls near Annapoorneshwari Nagar.'
+          'Top kids play area near me in Nagarbhavi, West Bangalore! Kids slide indoor arena, slides for kids, toddler roleplay, café lounge & birthday parties (up to 60+ guests) from ₹249. Call +91 97397 80837 / +91 99459 58367 or WhatsApp +91 95386 78201.'
         );
       }
     }

@@ -452,8 +452,8 @@ export const SEO_FAQ_ITEMS = [
     answer: 'Yes! Although Slide & Glide is located on the 3rd floor of S N Arcade, the building features convenient lift (elevator) access straight from the ground floor—making it effortless for parents with baby strollers, toddlers, and elderly grandparents visiting for playtime or birthday parties.',
   },
   {
-    question: 'How do I get directions or make a booking?',
-    answer: 'Use the Google Maps link in our location section, or call our primary line directly at +91 97397 80837 (secondary: +91 99459 58367) or chat with us on WhatsApp.',
+    question: 'What is the phone number and WhatsApp number for directions or bookings?',
+    answer: 'You can call our primary line at +91 97397 80837 or alternate line at +91 99459 58367. For instant WhatsApp enquiries and bookings, message +91 95386 78201, or use the Google Maps link in our location section.',
   },
   {
     question: 'Is the play area safe and hygienic? Is it CCTV monitored and cleaned every day?',
