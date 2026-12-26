@@ -52,24 +52,35 @@ export const ContactSection: React.FC = () => {
   const handleContactSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    const subject = `Contact Us: ${contactForm.topic} - ${contactForm.name || 'Parent Enquiry'}`;
+    const cleanSingleLine = (value: string, maxLen = 120) =>
+      value.replace(/[\r\n\u0000-\u001F\u007F]+/g, ' ').trim().slice(0, maxLen);
+    const cleanMultiline = (value: string, maxLen = 1000) =>
+      value.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '').trim().slice(0, maxLen);
+
+    const name = cleanSingleLine(contactForm.name, 100);
+    const phone = cleanSingleLine(contactForm.phone, 25);
+    const email = cleanSingleLine(contactForm.email, 120);
+    const topic = cleanSingleLine(contactForm.topic, 80);
+    const message = cleanMultiline(contactForm.message, 1000);
+
+    const subject = `Contact Us: ${topic} - ${name || 'Parent Enquiry'}`;
     const body = `Hi Slide & Glide Team,
 
-I would like to reach out regarding: ${contactForm.topic}
+I would like to reach out regarding: ${topic}
 
 --- CONTACT DETAILS ---
-• Name: ${contactForm.name}
-• Phone / WhatsApp: ${contactForm.phone}
-• Email: ${contactForm.email || 'Not provided'}
+• Name: ${name}
+• Phone / WhatsApp: ${phone}
+• Email: ${email || 'Not provided'}
 
 --- MESSAGE ---
-${contactForm.message}
+${message}
 
 Warm regards,
-${contactForm.name}`;
+${name}`;
 
     const generatedMailto = `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    const waMessage = `Hi Slide & Glide! My name is ${contactForm.name} (${contactForm.phone}). Topic: ${contactForm.topic}. ${contactForm.message}`;
+    const waMessage = `Hi Slide & Glide! My name is ${name} (${phone}). Topic: ${topic}. ${message}`;
     const generatedWa = `https://wa.me/919538678201?text=${encodeURIComponent(waMessage)}`;
 
     setMailtoUrl(generatedMailto);
@@ -372,6 +383,7 @@ ${contactForm.name}`;
                     type="text"
                     name="name"
                     required
+                    maxLength={100}
                     value={contactForm.name}
                     onChange={handleFormChange}
                     placeholder="e.g. Karthik Sharma"
@@ -387,6 +399,7 @@ ${contactForm.name}`;
                     type="tel"
                     name="phone"
                     required
+                    maxLength={25}
                     value={contactForm.phone}
                     onChange={handleFormChange}
                     placeholder="e.g. +91 97397 80837"
@@ -401,6 +414,7 @@ ${contactForm.name}`;
                   <input
                     type="email"
                     name="email"
+                    maxLength={120}
                     value={contactForm.email}
                     onChange={handleFormChange}
                     placeholder="you@example.com"
@@ -433,6 +447,7 @@ ${contactForm.name}`;
                     name="message"
                     rows={3}
                     required
+                    maxLength={1000}
                     value={contactForm.message}
                     onChange={handleFormChange}
                     placeholder="Tell us your question, preferred date, or membership interest..."

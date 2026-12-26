@@ -33,11 +33,21 @@ export default function App() {
 
   // Listen to hash changes for robust client-side routing & deep linking
   useEffect(() => {
+    const safeDecodeSlug = (raw?: string): string | null => {
+      if (!raw || raw.length > 200) return null;
+      try {
+        const decoded = decodeURIComponent(raw).trim();
+        return decoded.length > 0 && decoded.length <= 160 ? decoded : null;
+      } catch {
+        return null;
+      }
+    };
+
     const handleHashChange = () => {
       const hash = window.location.hash;
       if (hash.startsWith('#blog')) {
         const parts = hash.split('/');
-        const slug = parts[1] ? decodeURIComponent(parts[1]) : null;
+        const slug = safeDecodeSlug(parts[1]);
         setCurrentRoute({ page: 'blog', slug });
         window.scrollTo({ top: 0, behavior: 'smooth' });
       } else {

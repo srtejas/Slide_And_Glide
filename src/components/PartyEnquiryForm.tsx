@@ -41,37 +41,49 @@ export const PartyEnquiryForm: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    const subject = `Birthday Party Enquiry - ${formData.childName || 'Child'} (${formData.childAge}) - Slide & Glide Nagarabhavi`;
+    const cleanSingleLine = (value: string, maxLen = 120) =>
+      value.replace(/[\r\n\u0000-\u001F\u007F]+/g, ' ').trim().slice(0, maxLen);
+    const cleanMultiline = (value: string, maxLen = 1000) =>
+      value.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '').trim().slice(0, maxLen);
+
+    const parentName = cleanSingleLine(formData.parentName, 100);
+    const phone = cleanSingleLine(formData.phone, 25);
+    const email = cleanSingleLine(formData.email, 120);
+    const childName = cleanSingleLine(formData.childName, 80);
+    const eventDate = cleanSingleLine(formData.eventDate, 20);
+    const notes = cleanMultiline(formData.notes, 800);
+
+    const subject = `Birthday Party Enquiry - ${childName || 'Child'} (${formData.childAge}) - Slide & Glide Nagarabhavi`;
     
     const body = `Hi Slide & Glide Team,
 
 I would like to enquire about hosting a birthday party at Slide & Glide Nagarabhavi.
 
 --- PARTY DETAILS ---
-• Parent Name: ${formData.parentName}
-• Contact Phone: ${formData.phone}
-• Parent Email: ${formData.email || 'Not provided'}
-• Child's Name: ${formData.childName || 'Our Child'} (${formData.childAge})
-• Event Date: ${formData.eventDate || 'Flexible / To be confirmed'}
+• Parent Name: ${parentName}
+• Contact Phone: ${phone}
+• Parent Email: ${email || 'Not provided'}
+• Child's Name: ${childName || 'Our Child'} (${formData.childAge})
+• Event Date: ${eventDate || 'Flexible / To be confirmed'}
 • Day & Time Slot: ${formData.timeSlot} (${formData.dayType === 'weekday' ? 'Weekday booking' : 'Weekend booking'})
 • Selected Package: ${formData.packageName}
 • Estimated Number of Guests: ${formData.guestCount}
 
 --- SPECIAL NOTES / REQUESTS ---
-${formData.notes || 'None'}
+${notes || 'None'}
 
 ${formData.dayType === 'weekday' ? '(Note: Excited about weekday play features including slides, swings, and obstacle area!)' : ''}
 
 Please confirm availability, pricing, and next steps for booking.
 
 Warm regards,
-${formData.parentName}
-Phone: ${formData.phone}`;
+${parentName}
+Phone: ${phone}`;
 
-    const mailtoUrl = `mailto:slide.glide.0926@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailtoUrl = `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setMailtoGeneratedUrl(mailtoUrl);
 
-    const waText = `Hi Slide & Glide! I have submitted a birthday party enquiry for my child ${formData.childName || ''} (${formData.childAge}) on ${formData.eventDate || 'an upcoming date'} (${formData.timeSlot}). Guests: ${formData.guestCount}. Package: ${formData.packageName}. Please share details!`;
+    const waText = `Hi Slide & Glide! I have submitted a birthday party enquiry for my child ${childName} (${formData.childAge}) on ${eventDate || 'an upcoming date'} (${formData.timeSlot}). Guests: ${formData.guestCount}. Package: ${formData.packageName}. Please share details!`;
     const waUrl = `https://wa.me/919538678201?text=${encodeURIComponent(waText)}`;
     setWhatsappGeneratedUrl(waUrl);
 
@@ -165,6 +177,7 @@ Phone: ${formData.phone}`;
                 type="text"
                 name="parentName"
                 required
+                maxLength={100}
                 value={formData.parentName}
                 onChange={handleChange}
                 placeholder="e.g. Deepika Ravi"
@@ -181,6 +194,7 @@ Phone: ${formData.phone}`;
                 type="tel"
                 name="phone"
                 required
+                maxLength={25}
                 value={formData.phone}
                 onChange={handleChange}
                 placeholder="e.g. 97397 80837"
@@ -196,6 +210,7 @@ Phone: ${formData.phone}`;
               <input
                 type="text"
                 name="childName"
+                maxLength={80}
                 value={formData.childName}
                 onChange={handleChange}
                 placeholder="e.g. Aarav"
@@ -331,6 +346,7 @@ Phone: ${formData.phone}`;
               <textarea
                 name="notes"
                 rows={2}
+                maxLength={800}
                 value={formData.notes}
                 onChange={handleChange}
                 placeholder="Mention any food preferences, specific decor themes, or toddler age requirements..."
